@@ -52,7 +52,7 @@ export default function Navigation() {
           href="#"
           className="font-mono text-lg font-bold text-primary transition-all duration-300 hover:drop-shadow-[0_0_8px_rgba(0,220,255,0.5)]"
         >
-          {"<CX />"}
+          {"<My Portfolio />"}
         </a>
 
         {/* Desktop nav */}

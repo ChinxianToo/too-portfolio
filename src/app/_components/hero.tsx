@@ -32,18 +32,17 @@ export default function HeroSection() {
 
         {/* Name */}
         <h1 className="mb-4 text-5xl font-bold tracking-tight text-foreground md:text-7xl lg:text-8xl">
-          <span className="text-balance">Too Chin</span>{" "}
-          <span className="text-primary drop-shadow-[0_0_20px_rgba(0,220,255,0.3)]">
-            Xian
-          </span>
+        <span className="text-primary drop-shadow-[0_0_20px_rgba(0,220,255,0.3)]">
+            Too
+          </span>{" "}
+          <span className="text-balance">Chin Xian</span>
         </h1>
 
         {/* Typing effect role */}
         <div className="mb-8 h-10 font-mono text-xl text-muted-foreground md:text-2xl">
           <TypingEffect
             texts={[
-              "AI Software Developer",
-              "Full-Stack Engineer",
+              "AI Engineer",
               "LLM & RAG Specialist",
               "Problem Solver",
             ]}
@@ -55,7 +54,7 @@ export default function HeroSection() {
           Results-driven AI Engineer with experience developing web and
           AI-powered applications, including helpdesk support systems integrated
           with large language models and RAG-based approaches. Focused on building
-          reliable, maintainable systems that deliver measurable business value.
+          reliable, maintainable systems that deliver measurable business value and improve operational efficiency.
         </p>
 
         {/* Contact pills */}
